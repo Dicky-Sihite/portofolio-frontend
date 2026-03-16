@@ -512,7 +512,7 @@ section {
    9. ABOUT
 ---------------------------------------------------------------- */
 .about {
-  padding: 50px 0;
+  padding: 30px 0;
   border-top: 1px solid var(--border);
 }
 
@@ -520,7 +520,7 @@ section {
   display: grid;
   grid-template-columns: 340px 1fr;
   gap: 80px;
-  align-items: center;
+  align-items: start;
 }
 
 .about-img-wrap {
@@ -652,6 +652,14 @@ section {
   -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
 }
 
+.tech-marquee-wrapper.reverse .tech-marquee-track {
+  animation: scrollMarqueeReverse 30s linear infinite;
+}
+
+.tech-marquee-wrapper:hover .tech-marquee-track {
+  animation-play-state: paused;
+}
+
 .tech-marquee-track {
   display: flex;
   width: max-content;
@@ -708,6 +716,10 @@ section {
   100% { transform: translateX(-50%); }
 }
 
+@keyframes scrollMarqueeReverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
 /* ----------------------------------------------------------------
    11. PROJECTS
 ---------------------------------------------------------------- */

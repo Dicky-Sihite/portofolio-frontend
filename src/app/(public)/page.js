@@ -26,8 +26,8 @@ export default async function Home() {
         <SocialMedia />
         <BackgroundBlobs />
       <About />
-      <TechStack />
       <Project projects={data.data} />
+      <TechStack />
       <Contact />
       <Footer />
     </main>
