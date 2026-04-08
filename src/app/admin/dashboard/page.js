@@ -10,14 +10,14 @@ export default function Dashboard() {
   const [projects, setProjects] = useState([])
 
   useEffect(() => {
-    fetch(`${process.env.NEXT_PUBLIC_API_URL}/projects`)
+    fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/projects`)
       .then(res => res.json())
       .then(data => setProjects(data.data))
   }, [])
 
   const handleDelete = async (id) => {
     const token = localStorage.getItem("token")
-    await fetch(`${process.env.NEXT_PUBLIC_API_URL}/projects/${id}`, {
+    await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/projects/${id}`, {
       method: "DELETE",
       headers: { Authorization: `Bearer ${token}` }
     })

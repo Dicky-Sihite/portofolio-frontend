@@ -19,7 +19,7 @@ export default function EditProject() {
 
   useEffect(() => {
 
-    fetch(`${process.env.NEXT_PUBLIC_API_URL}/projects/${id}`)
+    fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/projects/${id}`)
       .then(res => res.json())
       .then(data => {
 
@@ -50,7 +50,7 @@ export default function EditProject() {
     }
 
     await fetch(
-      `${process.env.NEXT_PUBLIC_API_URL}/projects/${id}`,
+      `${process.env.NEXT_PUBLIC_API_URL}/api/projects/${id}`,
       {
         method: "PUT",
         headers: {

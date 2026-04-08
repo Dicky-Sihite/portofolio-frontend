@@ -14,7 +14,13 @@ import BackgroundBlobs from "@/app/components/effect/BackgroundBlobs"
 
 export default async function Home() {
 
-  const data = await getProjects()
+  let projects = []
+  try {
+    const data = await getProjects()
+    projects = data?.data || []
+  } catch (error) {
+    console.error("Failed to fetch projects:", error)
+  }
 
   return (
     <main>
@@ -26,7 +32,7 @@ export default async function Home() {
         <SocialMedia />
         <BackgroundBlobs />
       <About />
-      <Project projects={data.data} />
+      <Project projects={projects} />
       <TechStack />
       <Contact />
       <Footer />

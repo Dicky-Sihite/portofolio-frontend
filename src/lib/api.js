@@ -2,7 +2,7 @@ const API_URL = process.env.NEXT_PUBLIC_API_URL
 
 export async function getProjects() {
 
-  const res = await fetch(`${API_URL}/projects`, {
+  const res = await fetch(`${API_URL}/api/projects`, {
     cache: "no-store"
   })
 
@@ -13,7 +13,7 @@ export async function getProjects() {
 export async function getProjectBySlug(slug) {
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/projects/${slug}`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/projects/${slug}`,
     { cache: "no-store" }
   )
 
@@ -23,7 +23,7 @@ export async function getProjectBySlug(slug) {
 
 export async function deleteProject(id, token) {
 
-  await fetch(`${API_URL}/projects/${id}`, {
+  await fetch(`${API_URL}/api/projects/${id}`, {
     method: "DELETE",
     headers: {
       Authorization: `Bearer ${token}`

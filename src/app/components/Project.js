@@ -4,7 +4,7 @@ import ProjectCard from "./ProjectCard";
 import { useState } from "react";
 
 
-export default function Project({ projects }) {
+export default function Project({ projects = [] }) {
 
     const [showAll, setShowAll] = useState(false);
     const visibleProjects = showAll ? projects : projects.slice(0, 6);

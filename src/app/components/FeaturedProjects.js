@@ -3,9 +3,13 @@ import ProjectCard from "./ProjectCard"
 
 export default async function FeaturedProjects(){
 
-  const data = await getProjects()
-
-  const projects = data.data.slice(0,3)
+  let projects = []
+  try {
+    const data = await getProjects()
+    projects = (data?.data || []).slice(0, 3)
+  } catch (error) {
+    console.error("Failed to fetch featured projects:", error)
+  }
 
   return(
 
