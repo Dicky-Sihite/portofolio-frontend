@@ -12,15 +12,14 @@ export default function About() {
         <div className="about-content">
           <h3 className="reveal">Building the digital future.</h3>
           <p className="reveal reveal-delay-1">
-            An active Informatics Management student at Universitas Negeri Surabaya with expertise in web development, 
-            database management, and UI/UX design. Experienced in developing web-based software using Laravel, CodeIgniter, and 
-            JavaScript frameworks, as well as designing user interfaces using Figma and Canva. 
+            Informatics Management student at Universitas Negeri Surabaya with a focus on Full-Stack Web Development.
+            Experienced in building web applications using JavaScript, PHP, Node.js, Express.js, Next.js, and Laravel, along with database management using PostgreSQL. 
+            Skilled in user interface design with Figma, from wireframing to interactive prototype design, and familiar with using GitHub in the software development workflow. 
           </p>
           <p className="reveal reveal-delay-2">
-            Experienced in the development of the Library Catalog Website for the Dinas Perpustakaan dan Kearsipan Kota Surabaya, 
-            including managing ±106,000 book records and redesigning the website interface to improve its modern appearance and usability. 
-            Able to work independently and collaboratively within a team, with strong adaptability and a fast learning mindset. Currently pursuing a career as 
-            a Full Stack Developer with the long-term goal of becoming a Senior Software Engineer.
+            Gained hands-on experience through a 4-month internship as a Full Stack Developer at the Dinas Perpustakaan dan Kearsipan Kota Surabaya, followed by a 4-month MSIB Independent Study program as a Backend Developer at Celerates (PT Mitra Talenta Group). 
+            These experiences covered the development of a Library Catalog Website, RESTful API implementation, and backend system development.  
+            Able to work both independently and in a team, with strong analytical and problem-solving skills in developing effective and well-structured software solutions.
           </p>
 
           <div className="skills-grid reveal reveal-delay-3">
