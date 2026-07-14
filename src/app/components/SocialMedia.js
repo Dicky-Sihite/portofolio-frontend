@@ -26,7 +26,7 @@ export default function SocialMedia() {
                 <img src="https://www.svgrepo.com/show/157006/linkedin.svg" />
             </a>
 
-            <a href="https://www.instagram.com/dicky_sihite.02/" target="_blank" rel="noopener noreferrer" className="menu-item item3">
+            <a href="https://www.instagram.com/dickyysht/" target="_blank" rel="noopener noreferrer" className="menu-item item3">
                 <img src="https://www.svgrepo.com/show/521711/instagram.svg" />
             </a>
 
